@@ -1,0 +1,123 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>بدر الشام | مطعم بدر الشام - سوهاج</title>
+<meta name="description" content="بدر الشام - مطعم في سوهاج شارع القاعات. شاورما، وجبات، فراخ، بروستد وعروض عائلية.">
+<style>
+@import url('https://fonts.googleapis.com/css2?family=Cairo:wght@400;500;600;700;800;900&family=Playfair+Display:wght@600;700&display=swap');
+:root{--bg:#08090b;--bg2:#101216;--card:#14161a;--gold:#d7a94a;--gold2:#f0ca70;--cream:#f5efe4;--muted:#a7a7a4;--line:rgba(255,255,255,.09);--brown:#2b2119}
+*{box-sizing:border-box;scroll-behavior:smooth}
+body{margin:0;background:radial-gradient(circle at 75% 10%,#211c15 0,#0b0c0e 32%,#08090b 70%);color:var(--cream);font-family:Cairo,sans-serif;overflow-x:hidden}
+a{color:inherit;text-decoration:none}.container{width:min(1180px,92%);margin:auto}
+nav{position:fixed;z-index:50;top:0;left:0;right:0;background:rgba(7,8,10,.72);backdrop-filter:blur(18px);border-bottom:1px solid var(--line)}
+.nav{height:76px;display:flex;align-items:center;justify-content:space-between;gap:20px}
+.logo{font-weight:900;font-size:25px;letter-spacing:.5px}.logo span{color:var(--gold)}
+.links{display:flex;gap:24px;font-size:14px;color:#ddd}.links a:hover{color:var(--gold2)}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:9px;padding:13px 20px;border-radius:13px;background:linear-gradient(135deg,var(--gold2),var(--gold));color:#15100a;font-weight:900;box-shadow:0 12px 30px rgba(215,169,74,.15);transition:.25s}.btn:hover{transform:translateY(-2px)}
+.hero{min-height:100vh;padding-top:76px;display:grid;place-items:center;position:relative;overflow:hidden}
+.hero:before{content:"";position:absolute;width:650px;height:650px;border-radius:50%;background:rgba(215,169,74,.08);filter:blur(8px);top:5%;left:-220px}
+.hero-grid{display:grid;grid-template-columns:1.05fr .95fr;align-items:center;gap:45px;padding:70px 0}
+.kicker{color:var(--gold2);font-weight:800;letter-spacing:1px;font-size:14px}.hero h1{font-size:clamp(48px,7vw,92px);line-height:.95;margin:18px 0}.hero h1 span{color:var(--gold2)}.hero p{font-size:18px;line-height:2;color:#c6c2ba;max-width:650px}.actions{display:flex;gap:12px;flex-wrap:wrap;margin-top:28px}.ghost{border:1px solid rgba(215,169,74,.35);background:rgba(255,255,255,.03);color:var(--cream)}
+.stage{height:510px;position:relative;display:grid;place-items:center;perspective:1000px}
+.plate{width:370px;height:370px;border-radius:50%;background:radial-gradient(circle,#e8c768 0 25%,#b87b2b 26% 35%,#19130e 36% 44%,#35312b 45% 47%,#171719 48%);box-shadow:0 50px 70px rgba(0,0,0,.55);transform:rotateX(62deg) rotateZ(-8deg);position:relative}
+.food{position:absolute;width:95px;height:58px;border-radius:48% 52% 45% 55%;background:linear-gradient(135deg,#7e321d,#d77b32 55%,#5c2416);box-shadow:inset 0 -7px 10px rgba(0,0,0,.25),0 8px 12px #0005;transform:translateZ(45px)}
+.food:nth-child(1){top:90px;left:130px;transform:rotate(-15deg) translateZ(45px)}.food:nth-child(2){top:150px;left:205px;transform:rotate(28deg) translateZ(50px)}.food:nth-child(3){top:215px;left:125px;transform:rotate(10deg) translateZ(48px)}.food:nth-child(4){top:165px;left:70px;transform:rotate(-35deg) translateZ(48px)}
+.rice{position:absolute;width:145px;height:80px;right:65px;bottom:85px;border-radius:50%;background:repeating-linear-gradient(20deg,#e8c85e 0 5px,#f4d879 6px 10px);transform:rotateX(55deg) rotateZ(-10deg);box-shadow:0 25px 20px #0005}
+.float{position:absolute;animation:float 5s ease-in-out infinite}.float.one{top:20px;right:25px}.float.two{bottom:30px;left:25px;animation-delay:1.2s}.float.three{top:190px;left:0;animation-delay:2s}
+.badge3d{padding:12px 16px;border-radius:18px;background:linear-gradient(145deg,#252525,#101010);border:1px solid #ffffff18;box-shadow:15px 20px 35px #0007;color:var(--gold2);font-weight:900;transform:rotate(-8deg)}
+@keyframes float{50%{transform:translateY(-16px) rotate(4deg)}}
+section{padding:105px 0}.section-head{text-align:center;margin-bottom:45px}.eyebrow{color:var(--gold);font-weight:800}.section-head h2{font-size:clamp(30px,4vw,52px);margin:10px 0}.section-head p{color:var(--muted);max-width:700px;margin:auto;line-height:1.9}
+.cards{display:grid;grid-template-columns:repeat(4,1fr);gap:16px}.card{background:linear-gradient(145deg,#17191d,#0e0f12);border:1px solid var(--line);border-radius:22px;padding:25px;min-height:180px;transition:.3s;position:relative;overflow:hidden}.card:hover{transform:translateY(-7px);border-color:#d7a94a55}.icon{font-size:34px}.card h3{margin:15px 0 8px}.card p{color:#9d9c98;line-height:1.7;font-size:14px}
+.menu-tabs{display:flex;gap:8px;justify-content:center;flex-wrap:wrap;margin-bottom:28px}.tab{border:1px solid var(--line);background:#111316;color:#bbb;padding:10px 16px;border-radius:999px;cursor:pointer;font-family:inherit}.tab.active,.tab:hover{background:var(--gold);color:#17110a;border-color:var(--gold)}
+.menu-grid{display:grid;grid-template-columns:repeat(2,1fr);gap:12px}.item{display:flex;align-items:center;gap:15px;padding:18px;background:#111316;border:1px solid var(--line);border-radius:16px}.item .name{font-weight:800}.item small{display:block;color:#8e8d88;margin-top:4px}.price{margin-right:auto;color:var(--gold2);font-weight:900;white-space:nowrap}
+.offers{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}.offer{background:#121316;border:1px solid #d7a94a30;border-radius:24px;overflow:hidden;position:relative}.offer img{width:100%;height:300px;object-fit:cover;display:block}.offer .info{padding:20px}.offer h3{margin:0 0 8px;font-size:20px}.offer .price2{font-size:28px;color:var(--gold2);font-weight:900}.offer p{color:#aaa;line-height:1.8;font-size:13px}
+.gallery{display:grid;grid-template-columns:repeat(4,1fr);gap:12px}.gallery img{width:100%;height:250px;object-fit:cover;border-radius:18px;border:1px solid var(--line);filter:saturate(.92);transition:.3s}.gallery img:hover{transform:scale(1.025);filter:saturate(1.1)}
+.about{display:grid;grid-template-columns:1fr 1fr;gap:35px;align-items:center}.about-box{background:linear-gradient(145deg,#181817,#0d0e10);border:1px solid var(--line);border-radius:28px;padding:35px}.about h2{font-size:45px;margin:0 0 20px}.about p{color:#aaa;line-height:2}.quote{font-size:24px;color:var(--cream);border-right:3px solid var(--gold);padding-right:18px}
+.contact{background:linear-gradient(135deg,#17130e,#0d0f12);border:1px solid #d7a94a30;border-radius:30px;padding:45px;display:grid;grid-template-columns:1fr auto;align-items:center;gap:20px}.contact h2{font-size:38px;margin:0 0 10px}.contact p{color:#aaa}.phone{font-size:28px;font-weight:900;color:var(--gold2);direction:ltr}
+footer{border-top:1px solid var(--line);padding:28px 0;color:#777;text-align:center}.credit{color:var(--gold2);font-weight:800;margin-top:8px}
+.reveal{opacity:0;transform:translateY(25px);transition:.7s}.reveal.show{opacity:1;transform:none}
+@media(max-width:900px){.links{display:none}.hero-grid,.about{grid-template-columns:1fr}.hero{min-height:auto}.stage{height:430px}.cards{grid-template-columns:repeat(2,1fr)}.offers{grid-template-columns:1fr 1fr}.gallery{grid-template-columns:repeat(2,1fr)}}
+@media(max-width:600px){section{padding:75px 0}.hero-grid{padding:45px 0}.hero h1{font-size:55px}.hero p{font-size:15px}.stage{transform:scale(.82);margin:-35px -35px}.cards,.menu-grid,.offers,.gallery{grid-template-columns:1fr}.contact{grid-template-columns:1fr;padding:28px}.contact h2{font-size:29px}.offer img{height:330px}}
+</style>
+</head>
+<body>
+<nav><div class="container nav">
+  <div class="logo">بدر <span>الشام</span></div>
+  <div class="links"><a href="#home">الرئيسية</a><a href="#menu">المنيو</a><a href="#offers">العروض</a><a href="#gallery">الصور</a><a href="#about">عن بدر الشام</a><a href="#contact">تواصل</a></div>
+  <a class="btn" href="tel:01142804504">اطلب دلوقتي</a>
+</div></nav>
+
+<header id="home" class="hero">
+<div class="container hero-grid">
+  <div class="reveal">
+    <div class="kicker">BAOR ELSHAM RESTAURANT • SOHAG</div>
+    <h1>طعم يستاهل<br><span>تجربته.</span></h1>
+    <p>في بدر الشام بنجمع بين الأكل الشرقي الأصيل واللمسة الحديثة في كل طبق. شاورما، مشويات، بروستد، فراخ ووجبات عائلية… طعم غني، كمية محترمة وتجربة معمولة علشان ترجع لها تاني.</p>
+    <div class="actions"><a class="btn" href="#menu">شوف المنيو</a><a class="btn ghost" href="#offers">اكتشف العروض</a></div>
+  </div>
+  <div class="stage reveal">
+    <div class="float one badge3d">🔥 طازة كل يوم</div><div class="float two badge3d">🍗 مذاق شرقي</div><div class="float three badge3d">⭐ اختيارك الصح</div>
+    <div class="plate"><div class="rice"></div><div class="food"></div><div class="food"></div><div class="food"></div><div class="food"></div></div>
+  </div>
+</div>
+</header>
+
+<section><div class="container"><div class="section-head reveal"><div class="eyebrow">ليه بدر الشام؟</div><h2>مش مجرد وجبة… دي تجربة</h2><p>اختيارات كتير، تجهيز بعناية وطعم يليق باللمة. كل تفصيلة عندنا معمولة علشان الوجبة توصل لك بالشكل اللي تحبه.</p></div>
+<div class="cards">
+<div class="card reveal"><div class="icon">🥙</div><h3>شاورما على اصولها</h3><p>سندوتشات ووجبات شاورما بمقاسات واختيارات مختلفة تناسب كل شهية.</p></div>
+<div class="card reveal"><div class="icon">🔥</div><h3>مشويات شهية</h3><p>تشكيلة من الفراخ والمشاوي بطعم التتبيلة والشارcoal اللي يفتح النفس.</p></div>
+<div class="card reveal"><div class="icon">🍗</div><h3>بروستد مقرمش</h3><p>قطع بروستد وجوانح بقرمشة قوية وتقديم يشبع العين قبل البطن.</p></div>
+<div class="card reveal"><div class="icon">👨‍👩‍👧‍👦</div><h3>لمة العيلة</h3><p>بوكسات وعروض كبيرة للصحاب والعيلة لما تكون اللمة محتاجة سفرة كاملة.</p></div>
+</div></div></section>
+
+<section id="menu"><div class="container"><div class="section-head reveal"><div class="eyebrow">OUR MENU</div><h2>منيو بدر الشام</h2><p>اختار القسم اللي نفسك فيه وشوف الأسعار مباشرة.</p></div>
+<div class="menu-tabs">
+<button class="tab active" data-cat="shawarma">الشاورما</button><button class="tab" data-cat="sandwich">السندوتشات</button><button class="tab" data-cat="meals">الوجبات</button><button class="tab" data-cat="chicken">الفراخ والبروستد</button><button class="tab" data-cat="extras">الإضافات</button>
+</div><div id="menuGrid" class="menu-grid"></div></div></section>
+
+<section id="offers"><div class="container"><div class="section-head reveal"><div class="eyebrow">SPECIAL OFFERS</div><h2>عروض بدر الشام</h2><p>العروض اللي بعتها مخصوص هتلاقيها هنا بالصور والأسعار.</p></div><div class="offers">
+<div class="offer reveal"><img src="assets/offer-1.jpg" alt="عرض وجبة فرخة مشوية" loading="lazy"><div class="info"><h3>وجبة فرخة مشوية</h3><p>رز + ثومية + مخلل + عيش + بطاطس</p><div class="price2">195 ج</div></div></div>
+<div class="offer reveal"><img src="assets/offer-2.jpg" alt="عرض وجبة مكسبين بدر الشام" loading="lazy"><div class="info"><h3>وجبة مكسبين بدر الشام</h3><p>نصف فرخة فحم + 5 قطع شيش فحم + 3 قطع شاورما عربي فراخ + رز وثومية ومخلل</p><div class="price2">270 ج</div></div></div>
+<div class="offer reveal"><img src="assets/offer-3.jpg" alt="عرض وجبة فرخة مشوية" loading="lazy"><div class="info"><h3>وجبة عائلية</h3><p>تشكيلة كبيرة للعيلة واللمة.</p><div class="price2">200 ج</div></div></div>
+<div class="offer reveal"><img src="assets/offer-4.jpg" alt="صينية اللمة" loading="lazy"><div class="info"><h3>صينية الامتاع</h3><p>تشكيلة كبيرة من الفراخ والبروستد والشاورما والبطاطس والرز.</p><div class="price2">660 ج</div></div></div>
+<div class="offer reveal"><img src="assets/offer-5.jpg" alt="صينية باب العمدة" loading="lazy"><div class="info"><h3>صينية باب العجاره</h3><p>24 قطعة شاورما عربي + 16 قطعة شيش + فرخة على الفحم + نصف كيلو رز بسمتي وبطاطس.</p><div class="price2">820 ج</div></div></div>
+<div class="offer reveal"><img src="assets/offer-6.jpg" alt="وجبة كرسبي فراخ" loading="lazy"><div class="info"><h3>ريست كريم اسمر فحم</h3><p>رز + ثومية + مخلل + عيش + بطاطس.</p><div class="price2">175 ج</div></div></div>
+<div class="offer reveal"><img src="assets/offer-7.jpg" alt="صينية القرمش" loading="lazy"><div class="info"><h3>صينية القريش</h3><p>4 قطع بروستد + 5 شاورما فراخ + 2 ورك + بطاطس + رز بسمتي.</p><div class="price2">660 ج</div></div></div>
+<div class="offer reveal"><img src="assets/offer-8.jpg" alt="صينية ليالي الشام" loading="lazy"><div class="info"><h3>صينية ليالي الشام</h3><p>24 قطعة شاورما عربي + 4 قطع كرسبي + 4 قطع بروستد + نصف فرخة شواية ومعاهم نصف كيلو رز بسمتي وبطاطس.</p><div class="price2">770 ج</div></div></div>
+<div class="offer reveal"><img src="assets/offer-9.jpg" alt="صينية السلطان" loading="lazy"><div class="info"><h3>صينية الاسطى</h3><p>4 قطع كرسبي + 12 قطعة شيش + 4 قطع بروستد + 5 خرائطش شاورما فراخ + نصف كيلو رز بسمتي وكمان بطاطس.</p><div class="price2">670 ج</div></div></div>
+</div></div></section>
+
+<section id="gallery"><div class="container"><div class="section-head reveal"><div class="eyebrow">FROM OUR KITCHEN</div><h2>صور من عروضنا ومنيوّنا</h2></div><div class="gallery">
+<img src="assets/offer-10.jpg" alt="منيو بدر الشام" loading="lazy"><img src="assets/offer-11.jpg" alt="منيو بدر الشام" loading="lazy"><img src="assets/offer-12.jpg" alt="منيو بدر الشام" loading="lazy"><img src="assets/offer-13.jpg" alt="منيو بدر الشام" loading="lazy"><img src="assets/offer-14.jpg" alt="منيو بدر الشام" loading="lazy"><img src="assets/offer-15.jpg" alt="منيو بدر الشام" loading="lazy"><img src="assets/offer-16.jpg" alt="صينية اللمة" loading="lazy"><img src="assets/offer-17.jpg" alt="صينية باب العمدة" loading="lazy">
+</div></div></section>
+
+<section id="about"><div class="container about"><div class="about-box reveal"><div class="eyebrow">ABOUT BAOR ELSHAM</div><h2>بدر الشام<br><span style="color:var(--gold2)">لكل لقمة حكاية</span></h2><p>من أول اختيار المكونات لحد التقديم، هدفنا بسيط: أكلك يبقى طازج، مشبع ولذيذ. عندنا اختيارات تناسب الفرد واللمة، وأسعار واضحة وعروض قوية.</p><div class="quote">"لما تكون عايز وجبة تفرحك… بدر الشام اختيار يليق باللمة."</div></div>
+<div class="about-box reveal"><div class="eyebrow">SOHAG</div><h3 style="font-size:28px">مستنيينك في شارع القاعات</h3><p>تعالى جرب بنفسك الشاورما والمشاوي والبروستد والوجبات والعروض. ولو مستعجل، تواصل معنا على الرقم الخاص بالمطعم.</p><a class="btn" href="tel:01142804504">01142804504</a></div></div></section>
+
+<section id="contact"><div class="container"><div class="contact reveal"><div><div class="eyebrow">ORDER & CONTACT</div><h2>جاهز للأكل؟ احنا جاهزين</h2><p>اتصل على رقم بدر الشام للطلب والاستفسار.</p></div><div><div class="phone">01142804504</div><a class="btn" style="margin-top:12px;width:100%" href="tel:01142804504">اتصل دلوقتي</a></div></div></div></section>
+
+<footer><div>© 2026 بدر الشام — سوهاج، شارع القاعات</div><div class="credit">تصميم المهندس محمد عصام</div></footer>
+
+<script>
+const menu = {
+shawarma:[
+["شاورما وسط","فراخ 75 • لحمة 85 • ميكس 80"],["شاورما كبير","فراخ 85 • لحمة 100 • ميكس 90"],["شاورما كايزر","فراخ 45 • لحمة 55 • ميكس 50"],["شاورما فينو","فراخ 80 • لحمة 85 • ميكس 85"],["صاروخ بدر الشام","فراخ 110 • لحمة 130 • ميكس 125"],["شاورما عربي","فراخ 110 • لحمة 140 • ميكس 125"],["شاورما عربي دبل","فراخ 180 • لحمة 215 • ميكس 195"],["شاورما ماريا","فراخ 125 • لحمة 140 • ميكس 130"],["شاورما مي ماريا","فراخ 85 • لحمة 95 • ميكس 90"]],
+sandwich:[
+["كريسبى","100"],["زنجر","100"],["شيش طاووق","100"],["مكسيكانو","95"],["فاهيتا فراخ","95"],["اسكالبوب","100"],["بطاطس","45"],["بطاطس موتزاريلا / شيدر","50"],["بطاطس صيامي","35"]],
+meals:[
+["وجبة كريسبى 4 قطع","165"],["وجبة زنجر 4 قطع","165"],["وجبة مكسيكانو","165"],["وجبة فاهيتا","165"],["وجبة شيش طاووق 10 قطع","165"],["وجبة إسكالوب","165"],["ماريا كريسبى","160"],["ميني ماريا كريسبى","90"],["وجبة الملوك","170"],["وجبة ميكس بدر الشام (صدر)","185"],["وجبة ميكس بدر الشام (ورك)","175"],["ميكس الأخوات","155"]],
+chicken:[
+["فرخة شواية","360"],["نصف فرخة شواية","200"],["ربع فرخة شواية (صدر)","130"],["ربع فرخة شواية (ورك)","115"],["وجبة بروستد 2 قطعة","130"],["وجبة بروستد 3 قطع","150"],["وجبة بروستد 5 قطع","235"],["وجبة بروستد 10 قطع","440"],["وجبة جوانح 4 قطع","90"],["وجبة جوانح 6 قطع","115"]],
+extras:[
+["ثومية","20"],["ثومية سبايسي","25"],["طحينة","35"],["كول سلو","35"],["عيش","5"],["أرز بسمتي","30"],["محمرة","20"],["باكت بطاطس","25"],["بطاطس شيدر / موتزاريلا","35"],["قطعة كريسبى","40"],["كاتشب","10"],["مايونيز","10"],["صوص باربيكيو","25"],["صوص الرانش","25"],["صوص ألف جزيرة","25"],["صوص تكساس","25"],["صوص شوت شيلي","25"],["صوص شيدر","25"],["مخلل","20"]]
+};
+function render(cat){document.getElementById("menuGrid").innerHTML=menu[cat].map(x=>`<div class="item"><div><div class="name">${x[0]}</div><small>${x[1]}</small></div><div class="price">جنيه</div></div>`).join("")}
+document.querySelectorAll(".tab").forEach(b=>b.onclick=()=>{document.querySelectorAll(".tab").forEach(x=>x.classList.remove("active"));b.classList.add("active");render(b.dataset.cat)});
+render("shawarma");
+const io=new IntersectionObserver(es=>es.forEach(e=>e.isIntersecting&&e.target.classList.add("show")),{threshold:.12});
+document.querySelectorAll(".reveal").forEach(x=>io.observe(x));
+</script>
+</body>
+</html>
